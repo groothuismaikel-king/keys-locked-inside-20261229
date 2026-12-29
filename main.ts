@@ -1,23 +1,22 @@
 // 31 Scratches, Replaced Tuesday
 //
-// Beats, in the keys' own voice:
-// 1. Counted grievance: nine years of a bent tooth forced into a
-//    sticky lock, leaving 31 white scratches as the tally.
-// 2. Betrayal with a name and a day: on Tuesday a shiny spare took
-//    their ring, so staying inside is wounded pride, not laziness.
-// 3. Punchline consequence: tonight Tom learns the 1am jiggle —
-//    the ritual only the old keys ever taught the lock.
-//
+// Revision after independent QA: the narrator is now unmistakable
+// in one read — "you gave my ring" makes the old key the speaker,
+// and "he" can only be Tuesday's shiny spare.
+// Beats, in the old key's own voice:
+// 1. Counted grievance: nine years and 31 white scratches in a
+//    sticky lock, the tally of loyal service.
+// 2. Betrayal with a name and a day: Tom gave the ring to
+//    Tuesday's shiny spare, so staying inside is wounded pride.
+// 3. Punchline consequence: the key hides under the couch tonight
+//    while the spare learns the 1am jiggle alone.
 // Gate: /output/entry.txt, 1-200 characters, one sentence; this
-// line is 184 characters.
-// Anti-stock: no "needed a day off", no hiding-in-a-pocket gag;
-// the excuse is a custody dispute over the ring, with the cost
-// landing on Tom at the door in the final clause.
-// Verified locally: 184 characters, one sentence, keys speaking.
+// line is 180 characters.
+// Verified locally: 180 characters, one sentence, key speaking.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Tom, nine years of forcing our bent tooth into your sticky lock left 31 white scratches, so we stayed inside when Tuesday's shiny spare took our ring; tonight he learns the 1am jiggle.";
+  "Tom, after nine years and 31 white scratches in your sticky lock, you gave my ring to Tuesday's shiny spare, so I'm staying under the couch tonight while he learns your 1am jiggle.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
